@@ -4,7 +4,7 @@ title: "Install"
 
 The four tools install separately: ctddump and seastamp are programs you
 download, nrtqclib is a Python package, and nrtqc-diff is a project you clone.
-The commands below install the versions nrt-audit {{< var suite.version >}}
+The commands below install the versions nrtqc-suite {{< var suite.version >}}
 bundles, on Linux or macOS. Each tool's page has the other ways to install it.
 
 ## What you need
@@ -23,7 +23,7 @@ Set `TARGET` to your platform: `x86_64-unknown-linux-gnu`,
 
 ```bash
 TARGET=x86_64-unknown-linux-gnu
-mkdir -p ~/.local/bin ~/nrt-audit && cd ~/nrt-audit
+mkdir -p ~/.local/bin ~/nrtqc-suite && cd ~/nrtqc-suite
 
 # ctddump and seastamp: the programs, and their folders for the helper scripts
 for tool in ctddump:v{{< var ctddump.version >}} seastamp:v{{< var seastamp.version >}}; do

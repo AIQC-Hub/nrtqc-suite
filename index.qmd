@@ -1,17 +1,17 @@
 ---
-title: "nrt-audit"
+title: "nrtqc-suite"
 subtitle: "Open tools to audit the near real time quality control flags of in situ ocean profiles"
 ---
 
 Ocean profiles reach their users within hours, flagged by automated near real
-time (NRT) quality control (QC). nrt-audit is a suite of four open tools that
+time (NRT) quality control (QC). nrtqc-suite is a suite of four open tools that
 check those flags from the distributed files alone. They read the NetCDF files
 of the Copernicus Marine in situ products, run the standard NRT QC tests on the
 profiles again, and compare the result with the flags the files carry.
 
 Each tool is a separate project, with its own documentation, releases and DOI.
 This site explains each tool and its part in the audit, how to install them,
-and how to run them on one product. A release of nrt-audit names the exact version of each
+and how to run them on one product. A release of nrtqc-suite names the exact version of each
 tool, so it can be cited once for all four (see [Cite](cite.qmd)).
 
 ## The tools
@@ -43,7 +43,7 @@ nrtqclib runs the automated tests of the recommendations for in situ data
 (EuroGOOS DATA-MEQ working group 2010,
 [doi:10.13155/36230](https://doi.org/10.13155/36230)), alike on every product
 and independently of the products' own QC. Its flags are a fixed, open
-reference to compare with, not the truth: where the two disagree, nrt-audit
+reference to compare with, not the truth: where the two disagree, nrtqc-suite
 shows where and by how much, and the files say why.
 
 ## Example outputs

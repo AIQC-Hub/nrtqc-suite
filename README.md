@@ -1,11 +1,11 @@
-# nrt-audit
+# nrtqc-suite
 
 Open tools to audit the near real time (NRT) quality control (QC) flags of in
 situ ocean profiles, from the distributed files alone.
 
-**Site:** <https://aiqc-hub.github.io/nrt-audit/>
+**Site:** <https://aiqc-hub.github.io/nrtqc-suite/>
 
-nrt-audit is a suite of four tools, each a separate project with its own
+nrtqc-suite is a suite of four tools, each a separate project with its own
 releases and DOI. This repository holds no code: it is the site that shows how
 the tools fit together, how to install them and how to run them, and the
 release that names which version of each tool belongs to the suite, so the
@@ -20,12 +20,14 @@ four can be cited once.
 
 ## Citing
 
-Cite the release of nrt-audit you used (see `CITATION.cff`, or GitHub's "Cite
-this repository"). Version 1.3.0 is
+Cite the release of nrtqc-suite you used (see `CITATION.cff`, or GitHub's "Cite
+this repository"). Version 1.3.1's DOI is assigned when Zenodo archives
+it. Version 1.3.0 is
 [doi:10.5281/zenodo.25095955](https://doi.org/10.5281/zenodo.25095955), and
 the concept DOI
 [10.5281/zenodo.24890753](https://doi.org/10.5281/zenodo.24890753) resolves to
-the latest release.
+the latest release. Releases 1.1.0 to 1.3.0 were published under the suite's
+former name, nrt-audit.
 
 ## The site
 

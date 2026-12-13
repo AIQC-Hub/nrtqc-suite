@@ -10,7 +10,7 @@ product, numbers its profiles and sorts each by pressure, keeping the upcast of
 a full down-and-up cast as a profile of its own. It marks every profile as a
 downcast, an upcast or merged passes, removes the profiles that cannot be
 tested and the obvious duplicates, and links the other duplicates, keeping a
-record of what it removed. Version {{< var ctddump.version >}} is part of nrt-audit
+record of what it removed. Version {{< var ctddump.version >}} is part of nrtqc-suite
 {{< var suite.version >}}.
 
 [Documentation](https://aiqc-hub.github.io/ctddump/) ·

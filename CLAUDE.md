@@ -117,7 +117,8 @@ A release names one version of each tool. To make one:
    `cite.qmd` and the README.
 
 **Status (2026-12-13):** 1.3.1 (the rename to nrtqc-suite, same tools as
-1.3.0) is being released. 1.3.0 (2026-12-11, nrtqc-diff 0.29.0), the last
+1.3.0) is released and archived on Zenodo: version DOI 10.5281/zenodo.25160621 (record
+25160621). 1.3.0 (2026-12-11, nrtqc-diff 0.29.0), the last
 release named nrt-audit, has version DOI 10.5281/zenodo.25095955 (record
 25095955). 1.2.0 (2026-12-09,
 nrtqc-diff 0.28.0) has version DOI 10.5281/zenodo.25024551 (record
@@ -137,7 +138,7 @@ that record.
 cites the suite once in place of the four tools. Its data release is
 `data-2026-12-12` (in `data.yml`), written by nrtqc-diff 0.29.0, which
 nrtqc-suite 1.3.1 bundles. Its `references.bib` (`saito_nrtaudit`) names
-nrt-audit: once Zenodo archives 1.3.1, the author is to have the manuscript
-session change its title to nrtqc-suite, its version, date and DOI to
-1.3.1's, and run `docx_refs.py update`. Keep the suite's title, version and tools in
+nrt-audit: the author is to have the manuscript session change its title to
+nrtqc-suite, its version to 1.3.1, its date to 2026-12-13 and its DOI to
+10.5281/zenodo.25160621, and run `docx_refs.py update`. Keep the suite's title, version and tools in
 step with that entry.

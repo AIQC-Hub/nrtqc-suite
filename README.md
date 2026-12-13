@@ -21,9 +21,8 @@ four can be cited once.
 ## Citing
 
 Cite the release of nrtqc-suite you used (see `CITATION.cff`, or GitHub's "Cite
-this repository"). Version 1.3.1's DOI is assigned when Zenodo archives
-it. Version 1.3.0 is
-[doi:10.5281/zenodo.25095955](https://doi.org/10.5281/zenodo.25095955), and
+this repository"). Version 1.3.1 is
+[doi:10.5281/zenodo.25160621](https://doi.org/10.5281/zenodo.25160621), and
 the concept DOI
 [10.5281/zenodo.24890753](https://doi.org/10.5281/zenodo.24890753) resolves to
 the latest release. Releases 1.1.0 to 1.3.0 were published under the suite's

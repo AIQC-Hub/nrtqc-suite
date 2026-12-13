@@ -9,7 +9,7 @@ the land, the distance to the coast, the sea or ocean area, the nearest
 country and municipality, or the nearest of your own locations. It reads and
 writes Parquet, CSV and TSV, and looks up each distinct position once, so a
 table of millions of observations at a few thousand positions is quick to
-stamp. Version {{< var seastamp.version >}} is part of nrt-audit
+stamp. Version {{< var seastamp.version >}} is part of nrtqc-suite
 {{< var suite.version >}}.
 
 [Documentation](https://aiqc-hub.github.io/seastamp/) ·

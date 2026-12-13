@@ -10,7 +10,7 @@ something, and writes small Parquet files. A static site queries those files
 in the browser, with no server, so it can be hosted on GitHub Pages. And the
 analyses measure the differences, as tables in Python and figures in R, for
 the site's Analyses pages and for a manuscript. Version
-{{< var nrtqc_diff.version >}} is part of nrt-audit {{< var suite.version >}}.
+{{< var nrtqc_diff.version >}} is part of nrtqc-suite {{< var suite.version >}}.
 
 [Site](https://aiqc-hub.github.io/nrtqc-diff/) ·
 [Code](https://github.com/AIQC-Hub/nrtqc-diff) ·
@@ -81,7 +81,7 @@ datasets:
     region: Baltic Sea
     product: NRT
     label: Baltic NRT
-    path: ~/nrt-audit-example/data/nrt_qc_0001/nrt_qc/nrt_qc_output.parquet
+    path: ~/nrtqc-suite-example/data/nrt_qc_0001/nrt_qc/nrt_qc_output.parquet
 ```
 
 Keep the rest of `config/datasets.yaml` as it is: it names the flag columns

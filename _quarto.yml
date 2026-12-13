@@ -7,10 +7,10 @@ project:
   post-render: scripts/page_titles.py
 
 website:
-  title: "nrt-audit"
+  title: "nrtqc-suite"
   description: "Open tools to audit the near real time quality control flags of in situ ocean profiles"
-  site-url: https://aiqc-hub.github.io/nrt-audit/
-  repo-url: https://github.com/AIQC-Hub/nrt-audit
+  site-url: https://aiqc-hub.github.io/nrtqc-suite/
+  repo-url: https://github.com/AIQC-Hub/nrtqc-suite
   navbar:
     left:
       - href: index.qmd
@@ -33,9 +33,9 @@ website:
         text: Cite
     right:
       - icon: github
-        href: https://github.com/AIQC-Hub/nrt-audit
+        href: https://github.com/AIQC-Hub/nrtqc-suite
   page-footer:
-    center: "nrt-audit {{< var suite.version >}}, MIT licence"
+    center: "nrtqc-suite {{< var suite.version >}}, MIT licence"
 
 format:
   html:

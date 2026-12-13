@@ -9,7 +9,7 @@ Parquet file of observations, runs each test, and writes one flag column per
 test and a final flag per variable. When the file carries the flags it was
 distributed with, nrtqclib also compares the two. Each run is set by a YAML
 file, so it can be repeated exactly. Version {{< var nrtqclib.version >}} is
-part of nrt-audit {{< var suite.version >}}.
+part of nrtqc-suite {{< var suite.version >}}.
 
 [Documentation](https://nrtqclib.readthedocs.io/) ·
 [Code](https://github.com/AIQC-Hub/nrtqclib) ·

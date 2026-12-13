@@ -8,7 +8,7 @@ product of the Baltic Sea (INSITU_BAL_PHYBGCWAV_DISCRETE_MYNRT_013_032). Every
 step keeps its files under one folder:
 
 ```bash
-E=~/nrt-audit-example
+E=~/nrtqc-suite-example
 mkdir -p $E/source $E/work $E/input $E/data $E/config $E/reference
 ```
 
@@ -104,7 +104,7 @@ Write a configuration file from the template:
 ```python
 import nrtqclib as nq
 
-nq.write_config_template("~/nrt-audit-example/config/nrt_qc_config.yaml")
+nq.write_config_template("~/nrtqc-suite-example/config/nrt_qc_config.yaml")
 ```
 
 Then edit three things in it.
@@ -114,9 +114,9 @@ Then edit three things in it.
 path_info_sets:
   - name: nrt_qc_path_1
     common:
-      base_path: ~/nrt-audit-example/data
+      base_path: ~/nrtqc-suite-example/data
     input:
-      base_path: ~/nrt-audit-example/input
+      base_path: ~/nrtqc-suite-example/input
       step_folder_name: ""
     concat:
       step_folder_name: nrt_qc
@@ -145,7 +145,7 @@ qc_item_sets:
 Run it:
 
 ```python
-config = nq.read_config("~/nrt-audit-example/config/nrt_qc_config.yaml")
+config = nq.read_config("~/nrtqc-suite-example/config/nrt_qc_config.yaml")
 print(config)          # what the run will do
 nq.run_nrt_qc(config)
 ```
@@ -170,7 +170,7 @@ datasets:
     region: Baltic Sea
     product: NRT
     label: Baltic NRT
-    path: ~/nrt-audit-example/data/nrt_qc_0001/nrt_qc/nrt_qc_output.parquet
+    path: ~/nrtqc-suite-example/data/nrt_qc_0001/nrt_qc/nrt_qc_output.parquet
 ```
 
 Build the site's data, then render the site and open it:

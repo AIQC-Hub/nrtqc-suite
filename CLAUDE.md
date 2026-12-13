@@ -1,15 +1,19 @@
 # CLAUDE.md
 
-`nrt-audit`: the site and the citable release of a suite of four open tools
+`nrtqc-suite`: the site and the citable release of a suite of four open tools
 that audit the near real time (NRT) quality control (QC) flags of in situ
 ocean profiles. The repository holds no tool code. It explains the tools,
 shows how to install and run them, and names, in each release, the version
 of each tool the suite bundles, so a paper can cite the four once.
 
-- Site: <https://aiqc-hub.github.io/nrt-audit/>
-- Repository: <https://github.com/AIQC-Hub/nrt-audit>
+- Site: <https://aiqc-hub.github.io/nrtqc-suite/>
+- Repository: <https://github.com/AIQC-Hub/nrtqc-suite>
+- The suite was named nrt-audit (repository AIQC-Hub/nrt-audit) until 1.3.0;
+  it was renamed on 2026-12-13. The local clone is still in
+  `/scratch/workspace/nrt-audit`. GitHub redirects the old repository URL,
+  but not the old site URL, which answers 404.
 
-| Tool | Repository | Bundled in 1.3.0 | Version DOI |
+| Tool | Repository | Bundled in 1.3.1 | Version DOI |
 | --- | --- | --- | --- |
 | ctddump | AIQC-Hub/ctddump (Rust CLI) | 0.43.1 | 10.5281/zenodo.24790227 |
 | seastamp | AIQC-Hub/seastamp (Rust CLI) | 0.19.1 | 10.5281/zenodo.24094203 |
@@ -112,8 +116,10 @@ A release names one version of each tool. To make one:
 3. Add the DOI to `_variables.yml` (`suite.doi`), `CITATION.cff` (`doi`),
    `cite.qmd` and the README.
 
-**Status (2026-12-11):** 1.3.0 (nrtqc-diff 0.29.0) is released and archived
-on Zenodo: version DOI 10.5281/zenodo.25095955 (record 25095955). 1.2.0 (2026-12-09,
+**Status (2026-12-13):** 1.3.1 (the rename to nrtqc-suite, same tools as
+1.3.0) is being released. 1.3.0 (2026-12-11, nrtqc-diff 0.29.0), the last
+release named nrt-audit, has version DOI 10.5281/zenodo.25095955 (record
+25095955). 1.2.0 (2026-12-09,
 nrtqc-diff 0.28.0) has version DOI 10.5281/zenodo.25024551 (record
 25024551). 1.1.0 (2026-12-06) has version DOI 10.5281/zenodo.24890754
 (record 24890754), the first release archived. The concept DOI of all is
@@ -128,10 +134,10 @@ that record.
 ## The manuscript that cites it
 
 `nrtqc-manuscript` (`/scratch/workspace/nrtqc-manuscript`, its own session)
-cites nrt-audit once in place of the four tools. Its data release is
+cites the suite once in place of the four tools. Its data release is
 `data-2026-12-12` (in `data.yml`), written by nrtqc-diff 0.29.0, which
-nrt-audit 1.3.0 bundles. Its `references.bib` (`saito_nrtaudit`) still cites
-1.2.0 (10.5281/zenodo.25024551): the author is to have the manuscript
-session update it to 1.3.0 (10.5281/zenodo.25095955, 2026-12-11) and run
-`docx_refs.py update`. Keep the suite's title, version and tools in
+nrtqc-suite 1.3.1 bundles. Its `references.bib` (`saito_nrtaudit`) names
+nrt-audit: once Zenodo archives 1.3.1, the author is to have the manuscript
+session change its title to nrtqc-suite, its version, date and DOI to
+1.3.1's, and run `docx_refs.py update`. Keep the suite's title, version and tools in
 step with that entry.

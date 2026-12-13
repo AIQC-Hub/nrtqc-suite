@@ -1,5 +1,14 @@
 # Changelog
 
+## 1.3.1 (2026-12-13)
+
+Renames the suite from nrt-audit to nrtqc-suite, with the repository
+(AIQC-Hub/nrtqc-suite) and the site (https://aiqc-hub.github.io/nrtqc-suite/).
+The citation, `CITATION.cff` and the Zenodo metadata carry the new name and
+addresses; releases 1.1.0 to 1.3.0 keep the former name in their records.
+Bundles the same tools as 1.3.0: ctddump 0.43.1, seastamp 0.19.1, nrtqclib
+0.1.7 and nrtqc-diff 0.29.0.
+
 ## 1.3.0 (2026-12-11)
 
 Bundles nrtqc-diff 0.29.0, with ctddump 0.43.1, seastamp 0.19.1 and nrtqclib

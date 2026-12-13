@@ -2,24 +2,25 @@
 title: "Cite"
 ---
 
-## Citing nrt-audit
+## Citing nrtqc-suite
 
-Cite the release of nrt-audit you used. It names the version of each tool, so
+Cite the release of nrtqc-suite you used. It names the version of each tool, so
 one reference covers all four:
 
-> Saito, T. (2026). *nrt-audit: open tools to audit the near real time quality
+> Saito, T. (2026). *nrtqc-suite: open tools to audit the near real time quality
 > control flags of in situ ocean profiles* (version {{< var suite.version >}}).
-> Zenodo. [doi:{{< var suite.doi >}}](https://doi.org/{{< var suite.doi >}})
+> Zenodo. DOI assigned when Zenodo archives this release.
 
-This DOI resolves to version {{< var suite.version >}}. The concept DOI,
+The concept DOI,
 [{{< var suite.concept_doi >}}](https://doi.org/{{< var suite.concept_doi >}}),
-resolves to the latest release.
+resolves to the latest release. Releases 1.1.0 to 1.3.0 were published under
+the suite's former name, nrt-audit, and keep it in their records.
 
 GitHub's "Cite this repository" button gives the same from `CITATION.cff`.
 
 ## The tools of this release
 
-nrt-audit {{< var suite.version >}} ({{< var suite.date >}}) bundles these
+nrtqc-suite {{< var suite.version >}} ({{< var suite.date >}}) bundles these
 releases. Each is archived on Zenodo, where its version DOI resolves to
 exactly that release and its concept DOI to the latest.
 
@@ -30,7 +31,7 @@ exactly that release and its concept DOI to the latest.
 | nrtqclib | {{< var nrtqclib.version >}} | {{< var nrtqclib.date >}} | [{{< var nrtqclib.doi >}}](https://doi.org/{{< var nrtqclib.doi >}}) | [{{< var nrtqclib.concept_doi >}}](https://doi.org/{{< var nrtqclib.concept_doi >}}) |
 | nrtqc-diff | {{< var nrtqc_diff.version >}} | {{< var nrtqc_diff.date >}} | [{{< var nrtqc_diff.doi >}}](https://doi.org/{{< var nrtqc_diff.doi >}}) | [{{< var nrtqc_diff.concept_doi >}}](https://doi.org/{{< var nrtqc_diff.concept_doi >}}) |
 
-A paper can cite nrt-audit in its references and list these versions and DOIs
+A paper can cite nrtqc-suite in its references and list these versions and DOIs
 in its code availability statement, so the exact tools stay on record.
 
 ## The tests

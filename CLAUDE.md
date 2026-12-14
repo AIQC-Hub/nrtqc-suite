@@ -14,12 +14,12 @@ of each tool the suite bundles, so a paper can cite the four once.
   GitHub redirects the old repository URL,
   but not the old site URL, which answers 404.
 
-| Tool | Repository | Bundled in 1.3.1 | Version DOI |
+| Tool | Repository | Bundled in 1.3.2 | Version DOI |
 | --- | --- | --- | --- |
 | ctddump | AIQC-Hub/ctddump (Rust CLI) | 0.43.1 | 10.5281/zenodo.24790227 |
 | seastamp | AIQC-Hub/seastamp (Rust CLI) | 0.19.1 | 10.5281/zenodo.24094203 |
 | nrtqclib | AIQC-Hub/nrtqclib (Python, PyPI) | 0.1.7 | 10.5281/zenodo.24167919 |
-| nrtqc-diff | AIQC-Hub/nrtqc-diff (Python and Quarto) | 0.29.0 | 10.5281/zenodo.25072372 |
+| nrtqc-diff | AIQC-Hub/nrtqc-diff (Python and Quarto) | 0.29.1 | 10.5281/zenodo.25154426 |
 
 The tools are separate projects with their own releases. Read them freely
 (`gh api repos/AIQC-Hub/<tool>/...`, local clones under `/scratch/workspace/`),
@@ -121,7 +121,9 @@ A release names one version of each tool. To make one:
 3. Add the DOI to `_variables.yml` (`suite.doi`), `CITATION.cff` (`doi`),
    `cite.qmd` and the README.
 
-**Status (2026-12-14):** 1.3.1 (the rename to nrtqc-suite, same tools as
+**Status (2026-12-14):** 1.3.2 (2026-12-14, nrtqc-diff 0.29.1, the tools
+that wrote the manuscript's data) is being released; its DOI is not yet
+assigned. 1.3.1 (the rename to nrtqc-suite, same tools as
 1.3.0) is released and archived on Zenodo: version DOI 10.5281/zenodo.25160621 (record
 25160621). On 2026-12-14 the author edited that record on zenodo.org to the
 title and description without "audit" (DataCite updated too), so it no longer
@@ -146,6 +148,7 @@ cites the suite once in place of the four tools. Since 2026-12-14 its
 `references.bib` (`saito_nrtaudit`) cites nrtqc-suite 1.3.1, titled
 "nrtqc-suite: open tools for the near real time quality control flags of in situ ocean profiles",
 dated 2026-12-13, DOI 10.5281/zenodo.25160621. Its data release is
-`data-2026-12-13` (in `data.yml`), written by nrtqc-diff 0.29.1; nrtqc-suite
-1.3.1 bundles nrtqc-diff 0.29.0. Keep the suite's title, version and tools in
+`data-2026-12-13` (in `data.yml`), written by nrtqc-diff 0.29.1, which
+nrtqc-suite 1.3.2 bundles (1.3.1 bundles 0.29.0): the manuscript is to cite
+1.3.2 once Zenodo assigns its DOI. Keep the suite's title, version and tools in
 step with that entry.

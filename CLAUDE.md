@@ -122,8 +122,8 @@ A release names one version of each tool. To make one:
    `cite.qmd` and the README.
 
 **Status (2026-12-14):** 1.3.2 (2026-12-14, nrtqc-diff 0.29.1, the tools
-that wrote the manuscript's data) is being released; its DOI is not yet
-assigned. 1.3.1 (the rename to nrtqc-suite, same tools as
+that wrote the manuscript's data) is released and archived on Zenodo:
+version DOI 10.5281/zenodo.25171476 (record 25171476). 1.3.1 (the rename to nrtqc-suite, same tools as
 1.3.0) is released and archived on Zenodo: version DOI 10.5281/zenodo.25160621 (record
 25160621). On 2026-12-14 the author edited that record on zenodo.org to the
 title and description without "audit" (DataCite updated too), so it no longer
@@ -149,6 +149,7 @@ cites the suite once in place of the four tools. Since 2026-12-14 its
 "nrtqc-suite: open tools for the near real time quality control flags of in situ ocean profiles",
 dated 2026-12-13, DOI 10.5281/zenodo.25160621. Its data release is
 `data-2026-12-13` (in `data.yml`), written by nrtqc-diff 0.29.1, which
-nrtqc-suite 1.3.2 bundles (1.3.1 bundles 0.29.0): the manuscript is to cite
-1.3.2 once Zenodo assigns its DOI. Keep the suite's title, version and tools in
+nrtqc-suite 1.3.2 bundles (1.3.1 bundles 0.29.0): the author is to have the
+manuscript session cite 1.3.2 (same title, date 2026-12-14, DOI
+10.5281/zenodo.25171476) and run `docx_refs.py update`. Keep the suite's title, version and tools in
 step with that entry.

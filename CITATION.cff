@@ -3,8 +3,9 @@ message: "If you use nrtqc-suite, please cite the release you used, with the met
 type: software
 title: "nrtqc-suite"
 abstract: >-
-  A suite of four open tools to audit the near real time (NRT) quality control
-  flags of in situ ocean profiles from the distributed files alone: ctddump
+  A suite of four open tools to check the near real time (NRT) quality control
+  flags of in situ ocean profiles against the recommended tests, from the
+  distributed files alone: ctddump
   converts the NetCDF files of the Copernicus Marine in situ products to
   Parquet, cleans them and links the duplicate profiles, seastamp stamps every position with the sea floor
   depth, nrtqclib runs the automated NRT QC tests, and nrtqc-diff compares the

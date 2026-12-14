@@ -8,7 +8,7 @@ project:
 
 website:
   title: "nrtqc-suite"
-  description: "Open tools to audit the near real time quality control flags of in situ ocean profiles"
+  description: "Open tools for the near real time quality control flags of in situ ocean profiles"
   site-url: https://aiqc-hub.github.io/nrtqc-suite/
   repo-url: https://github.com/AIQC-Hub/nrtqc-suite
   navbar:

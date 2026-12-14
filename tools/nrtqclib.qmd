@@ -16,7 +16,7 @@ part of nrtqc-suite {{< var suite.version >}}.
 [PyPI](https://pypi.org/project/nrtqclib/) ·
 [DOI {{< var nrtqclib.doi >}}](https://doi.org/{{< var nrtqclib.doi >}})
 
-## Its part in the audit
+## Its part in the assessment
 
 nrtqclib is the reference the distributed flags are compared with. It runs
 the tests of the recommendations for in situ data

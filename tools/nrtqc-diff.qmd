@@ -17,9 +17,9 @@ the site's Analyses pages and for a manuscript. Version
 [Data releases](https://github.com/AIQC-Hub/nrtqc-diff-data/releases) ·
 [DOI {{< var nrtqc_diff.doi >}}](https://doi.org/{{< var nrtqc_diff.doi >}})
 
-## Its part in the audit
+## Its part in the assessment
 
-nrtqc-diff is where the audit's findings come from. It compares the two sets
+nrtqc-diff is where the assessment's findings come from. It compares the two sets
 of flags value by value, finds where the differences come from (a product, a
 platform, a profile, a test), and measures each issue. For each profile it
 gives a class per side, saying why nrtqclib alone or the producer alone flags

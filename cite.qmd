@@ -7,7 +7,7 @@ title: "Cite"
 Cite the release of nrtqc-suite you used. It names the version of each tool, so
 one reference covers all four:
 
-> Saito, T. (2026). *nrtqc-suite: open tools to audit the near real time quality
+> Saito, T. (2026). *nrtqc-suite: open tools for the near real time quality
 > control flags of in situ ocean profiles* (version {{< var suite.version >}}).
 > Zenodo. [doi:{{< var suite.doi >}}](https://doi.org/{{< var suite.doi >}})
 

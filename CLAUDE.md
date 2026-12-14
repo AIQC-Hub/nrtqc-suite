@@ -1,7 +1,7 @@
 # CLAUDE.md
 
 `nrtqc-suite`: the site and the citable release of a suite of four open tools
-that audit the near real time (NRT) quality control (QC) flags of in situ
+that check the near real time (NRT) quality control (QC) flags of in situ
 ocean profiles. The repository holds no tool code. It explains the tools,
 shows how to install and run them, and names, in each release, the version
 of each tool the suite bundles, so a paper can cite the four once.
@@ -32,7 +32,7 @@ but never change them from here: an edit there is the author's decision.
 | `_quarto.yml` | The website: navbar (Overview, Tools menu, Install, Example, Cite), theme, `styles.css`, the post-render step |
 | `_variables.yml` | The suite's version and date, and each tool's version, date, version DOI and concept DOI. Pages read them with `{{< var ctddump.version >}}` |
 | `index.qmd` | Overview: the tools, how they fit together (a mermaid diagram), the example report sites |
-| `tools/*.qmd` | One page per tool: what it does, its part in the audit, install, quick start, commands, outputs, links |
+| `tools/*.qmd` | One page per tool: what it does, its part in the assessment, install, quick start, commands, outputs, links |
 | `install.qmd` | What each tool needs, and all four installed at the bundled versions |
 | `example.qmd` | The Baltic NRT product, from download to nrtqc-diff's dashboard |
 | `cite.qmd` | How to cite the suite, and the tools' versions and DOIs |
@@ -64,6 +64,10 @@ quarto render             # into _site/, which is git-ignored
 
 ## Writing the pages
 
+- **Do not write "audit"** (only the former name nrt-audit, where it is
+  history). The suite and the manuscript say the tools "check" the flags,
+  and "the assessment", to keep a supportive tone toward the data
+  producers. The suite's title is "nrtqc-suite: open tools for the near real time quality control flags of in situ ocean profiles".
 - **Never write an em dash (U+2014) or an en dash (U+2013)**, in pages,
   docs, code, comments or commit messages. Check before committing:
   `git ls-files -z | xargs -0 grep -lP '[\x{2013}\x{2014}]'` must print
@@ -136,10 +140,10 @@ that record.
 ## The manuscript that cites it
 
 `nrtqc-manuscript` (`/scratch/workspace/nrtqc-manuscript`, its own session)
-cites the suite once in place of the four tools. Its data release is
-`data-2026-12-12` (in `data.yml`), written by nrtqc-diff 0.29.0, which
-nrtqc-suite 1.3.1 bundles. Its `references.bib` (`saito_nrtaudit`) names
-nrt-audit: the author is to have the manuscript session change its title to
-nrtqc-suite, its version to 1.3.1, its date to 2026-12-13 and its DOI to
-10.5281/zenodo.25160621, and run `docx_refs.py update`. Keep the suite's title, version and tools in
+cites the suite once in place of the four tools. Since 2026-12-14 its
+`references.bib` (`saito_nrtaudit`) cites nrtqc-suite 1.3.1, titled
+"nrtqc-suite: open tools for the near real time quality control flags of in situ ocean profiles",
+dated 2026-12-13, DOI 10.5281/zenodo.25160621. Its data release is
+`data-2026-12-13` (in `data.yml`), written by nrtqc-diff 0.29.1; nrtqc-suite
+1.3.1 bundles nrtqc-diff 0.29.0. Keep the suite's title, version and tools in
 step with that entry.

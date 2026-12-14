@@ -12,7 +12,7 @@ bundles, on Linux or macOS. Each tool's page has the other ways to install it.
 | Tool | Version | How | Needs |
 | -------------------- | ------------ | ------------------------------ | ------------------------------------------------------------ |
 | [ctddump](tools/ctddump.qmd) | {{< var ctddump.version >}} | Release archive, or `cargo install` | Nothing for the archive. For downloading data, the [Copernicus Marine Toolbox](https://help.marine.copernicus.eu/en/collections/9080063-copernicus-marine-toolbox) and a free account |
-| [seastamp](tools/seastamp.qmd) | {{< var seastamp.version >}} | Release archive, or `cargo install` | Nothing for the archive. Its reference data (GEBCO and GSHHG for the audit) |
+| [seastamp](tools/seastamp.qmd) | {{< var seastamp.version >}} | Release archive, or `cargo install` | Nothing for the archive. Its reference data (GEBCO and GSHHG for the assessment) |
 | [nrtqclib](tools/nrtqclib.qmd) | {{< var nrtqclib.version >}} | `pip install` | Python 3.12 or newer |
 | [nrtqc-diff](tools/nrtqc-diff.qmd) | {{< var nrtqc_diff.version >}} | `git clone`, then `uv sync` | [uv](https://docs.astral.sh/uv/), [Quarto](https://quarto.org) 1.9 or newer for its site, R 4.3 or newer for its figures |
 

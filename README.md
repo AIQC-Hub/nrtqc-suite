@@ -1,7 +1,8 @@
 # nrtqc-suite
 
-Open tools to audit the near real time (NRT) quality control (QC) flags of in
-situ ocean profiles, from the distributed files alone.
+Open tools to check the near real time (NRT) quality control (QC) flags of in
+situ ocean profiles against the recommended tests, from the distributed files
+alone.
 
 **Site:** <https://aiqc-hub.github.io/nrtqc-suite/>
 
@@ -35,7 +36,7 @@ A [Quarto](https://quarto.org) website:
 | File | Page |
 | --- | --- |
 | `index.qmd` | Overview: the tools, how they fit together, example outputs |
-| `tools/*.qmd` | One page per tool: what it does, its part in the audit, install, a quick start, its commands and outputs |
+| `tools/*.qmd` | One page per tool: what it does, its part in the assessment, install, a quick start, its commands and outputs |
 | `install.qmd` | What each tool needs, and all four installed at the bundled versions |
 | `example.qmd` | The Baltic NRT product, from its NetCDF files to the flag differences |
 | `cite.qmd` | How to cite, and the versions and DOIs of this release |

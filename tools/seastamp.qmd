@@ -17,11 +17,11 @@ stamp. Version {{< var seastamp.version >}} is part of nrtqc-suite
 [crates.io](https://crates.io/crates/seastamp) ·
 [DOI {{< var seastamp.doi >}}](https://doi.org/{{< var seastamp.doi >}})
 
-## Its part in the audit
+## Its part in the assessment
 
 The position on land test needs the depth of the sea floor at each profile,
 which the CTD files do not hold. seastamp takes it from the GEBCO grid, so the
-audit can find the profiles placed on land and see how the products flag them.
+assessment can find the profiles placed on land and see how the products flag them.
 The distance to the coast shows how far inland, or how close to the shore, a
 profile placed on land lies.
 
@@ -67,7 +67,7 @@ See the [installation guide](https://aiqc-hub.github.io/seastamp/installation.ht
 
 The datasets are large and not bundled. The archive's download script fetches
 and unpacks them under `./data/`, one folder per source (`--data DIR` puts them
-elsewhere). The audit needs GEBCO, and GSHHG for the distance to the coast:
+elsewhere). The assessment needs GEBCO, and GSHHG for the distance to the coast:
 
 ```bash
 scripts/download_data.sh download gebco gshhg

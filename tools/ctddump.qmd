@@ -18,11 +18,11 @@ record of what it removed. Version {{< var ctddump.version >}} is part of nrtqc-
 [crates.io](https://crates.io/crates/ctddump) ·
 [DOI {{< var ctddump.doi >}}](https://doi.org/{{< var ctddump.doi >}})
 
-## Its part in the audit
+## Its part in the assessment
 
 Every later step works on the table ctddump builds, so its choices are part of
-the audit. It reads each product as its files store it, which lets the audit
-see what a user downloads: the data mode of every value, the flags, and the
+the assessment. It reads each product as its files store it, which lets the
+assessment see what a user downloads: the data mode of every value, the flags, and the
 positions and platform codes as given. Before the merge sorts the profiles by
 pressure, `markpres` reads each file in its stored order. It records the
 profiles whose pressure steps back up, which the sort would hide, and marks the

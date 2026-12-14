@@ -1,7 +1,7 @@
 # CLAUDE.md
 
 `nrtqc-suite`: the site and the citable release of a suite of four open tools
-that audit the near real time (NRT) quality control (QC) flags of in situ
+that check the near real time (NRT) quality control (QC) flags of in situ
 ocean profiles. The repository holds no tool code. It explains the tools,
 shows how to install and run them, and names, in each release, the version
 of each tool the suite bundles, so a paper can cite the four once.
@@ -9,16 +9,17 @@ of each tool the suite bundles, so a paper can cite the four once.
 - Site: <https://aiqc-hub.github.io/nrtqc-suite/>
 - Repository: <https://github.com/AIQC-Hub/nrtqc-suite>
 - The suite was named nrt-audit (repository AIQC-Hub/nrt-audit) until 1.3.0;
-  it was renamed on 2026-12-13. The local clone is still in
-  `/scratch/workspace/nrt-audit`. GitHub redirects the old repository URL,
+  it was renamed on 2026-12-13. The local clone is in
+  `/scratch/workspace/nrt-suite` (folder `nrt-audit` until 2026-12-13).
+  GitHub redirects the old repository URL,
   but not the old site URL, which answers 404.
 
-| Tool | Repository | Bundled in 1.3.1 | Version DOI |
+| Tool | Repository | Bundled in 1.3.2 | Version DOI |
 | --- | --- | --- | --- |
 | ctddump | AIQC-Hub/ctddump (Rust CLI) | 0.43.1 | 10.5281/zenodo.24790227 |
 | seastamp | AIQC-Hub/seastamp (Rust CLI) | 0.19.1 | 10.5281/zenodo.24094203 |
 | nrtqclib | AIQC-Hub/nrtqclib (Python, PyPI) | 0.1.7 | 10.5281/zenodo.24167919 |
-| nrtqc-diff | AIQC-Hub/nrtqc-diff (Python and Quarto) | 0.29.0 | 10.5281/zenodo.25072372 |
+| nrtqc-diff | AIQC-Hub/nrtqc-diff (Python and Quarto) | 0.29.1 | 10.5281/zenodo.25154426 |
 
 The tools are separate projects with their own releases. Read them freely
 (`gh api repos/AIQC-Hub/<tool>/...`, local clones under `/scratch/workspace/`),
@@ -31,7 +32,7 @@ but never change them from here: an edit there is the author's decision.
 | `_quarto.yml` | The website: navbar (Overview, Tools menu, Install, Example, Cite), theme, `styles.css`, the post-render step |
 | `_variables.yml` | The suite's version and date, and each tool's version, date, version DOI and concept DOI. Pages read them with `{{< var ctddump.version >}}` |
 | `index.qmd` | Overview: the tools, how they fit together (a mermaid diagram), the example report sites |
-| `tools/*.qmd` | One page per tool: what it does, its part in the audit, install, quick start, commands, outputs, links |
+| `tools/*.qmd` | One page per tool: what it does, its part in the assessment, install, quick start, commands, outputs, links |
 | `install.qmd` | What each tool needs, and all four installed at the bundled versions |
 | `example.qmd` | The Baltic NRT product, from download to nrtqc-diff's dashboard |
 | `cite.qmd` | How to cite the suite, and the tools' versions and DOIs |
@@ -63,6 +64,10 @@ quarto render             # into _site/, which is git-ignored
 
 ## Writing the pages
 
+- **Do not write "audit"** (only the former name nrt-audit, where it is
+  history). The suite and the manuscript say the tools "check" the flags,
+  and "the assessment", to keep a supportive tone toward the data
+  producers. The suite's title is "nrtqc-suite: open tools for the near real time quality control flags of in situ ocean profiles".
 - **Never write an em dash (U+2014) or an en dash (U+2013)**, in pages,
   docs, code, comments or commit messages. Check before committing:
   `git ls-files -z | xargs -0 grep -lP '[\x{2013}\x{2014}]'` must print
@@ -116,9 +121,13 @@ A release names one version of each tool. To make one:
 3. Add the DOI to `_variables.yml` (`suite.doi`), `CITATION.cff` (`doi`),
    `cite.qmd` and the README.
 
-**Status (2026-12-13):** 1.3.1 (the rename to nrtqc-suite, same tools as
+**Status (2026-12-14):** 1.3.2 (2026-12-14, nrtqc-diff 0.29.1, the tools
+that wrote the manuscript's data) is being released; its DOI is not yet
+assigned. 1.3.1 (the rename to nrtqc-suite, same tools as
 1.3.0) is released and archived on Zenodo: version DOI 10.5281/zenodo.25160621 (record
-25160621). 1.3.0 (2026-12-11, nrtqc-diff 0.29.0), the last
+25160621). On 2026-12-14 the author edited that record on zenodo.org to the
+title and description without "audit" (DataCite updated too), so it no longer
+matches the `.zenodo.json` in the tag `v1.3.1`; `develop`'s does. 1.3.0 (2026-12-11, nrtqc-diff 0.29.0), the last
 release named nrt-audit, has version DOI 10.5281/zenodo.25095955 (record
 25095955). 1.2.0 (2026-12-09,
 nrtqc-diff 0.28.0) has version DOI 10.5281/zenodo.25024551 (record
@@ -135,10 +144,11 @@ that record.
 ## The manuscript that cites it
 
 `nrtqc-manuscript` (`/scratch/workspace/nrtqc-manuscript`, its own session)
-cites the suite once in place of the four tools. Its data release is
-`data-2026-12-12` (in `data.yml`), written by nrtqc-diff 0.29.0, which
-nrtqc-suite 1.3.1 bundles. Its `references.bib` (`saito_nrtaudit`) names
-nrt-audit: the author is to have the manuscript session change its title to
-nrtqc-suite, its version to 1.3.1, its date to 2026-12-13 and its DOI to
-10.5281/zenodo.25160621, and run `docx_refs.py update`. Keep the suite's title, version and tools in
+cites the suite once in place of the four tools. Since 2026-12-14 its
+`references.bib` (`saito_nrtaudit`) cites nrtqc-suite 1.3.1, titled
+"nrtqc-suite: open tools for the near real time quality control flags of in situ ocean profiles",
+dated 2026-12-13, DOI 10.5281/zenodo.25160621. Its data release is
+`data-2026-12-13` (in `data.yml`), written by nrtqc-diff 0.29.1, which
+nrtqc-suite 1.3.2 bundles (1.3.1 bundles 0.29.0): the manuscript is to cite
+1.3.2 once Zenodo assigns its DOI. Keep the suite's title, version and tools in
 step with that entry.

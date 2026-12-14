@@ -1,6 +1,6 @@
 ---
 title: "nrtqc-suite"
-subtitle: "Open tools to audit the near real time quality control flags of in situ ocean profiles"
+subtitle: "Open tools for the near real time quality control flags of in situ ocean profiles"
 ---
 
 Ocean profiles reach their users within hours, flagged by automated near real
@@ -10,7 +10,7 @@ of the Copernicus Marine in situ products, run the standard NRT QC tests on the
 profiles again, and compare the result with the flags the files carry.
 
 Each tool is a separate project, with its own documentation, releases and DOI.
-This site explains each tool and its part in the audit, how to install them,
+This site explains each tool and its part in the assessment, how to install them,
 and how to run them on one product. A release of nrtqc-suite names the exact version of each
 tool, so it can be cited once for all four (see [Cite](cite.qmd)).
 

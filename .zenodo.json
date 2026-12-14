@@ -1,7 +1,7 @@
 {
-  "title": "nrtqc-suite: open tools to audit the near real time quality control flags of in situ ocean profiles",
+  "title": "nrtqc-suite: open tools for the near real time quality control flags of in situ ocean profiles",
   "upload_type": "software",
-  "description": "<p>A suite of four open tools to audit the near real time (NRT) quality control flags of in situ ocean profiles from the distributed files alone. ctddump converts the NetCDF files of the Copernicus Marine in situ products to Parquet, cleans them and links the duplicate profiles, seastamp stamps every position with the sea floor depth, nrtqclib runs the automated NRT QC tests, and nrtqc-diff compares the distributed flags with nrtqclib's.</p><p>This release bundles ctddump 0.43.1, seastamp 0.19.1, nrtqclib 0.1.7 and nrtqc-diff 0.29.0.</p>",
+  "description": "<p>A suite of four open tools to check the near real time (NRT) quality control flags of in situ ocean profiles against the recommended tests, from the distributed files alone. ctddump converts the NetCDF files of the Copernicus Marine in situ products to Parquet, cleans them and links the duplicate profiles, seastamp stamps every position with the sea floor depth, nrtqclib runs the automated NRT QC tests, and nrtqc-diff compares the distributed flags with nrtqclib's.</p><p>This release bundles ctddump 0.43.1, seastamp 0.19.1, nrtqclib 0.1.7 and nrtqc-diff 0.29.1.</p>",
   "creators": [
     {"name": "Saito, Takaya"}
   ],
@@ -11,7 +11,7 @@
     {"identifier": "10.5281/zenodo.24790227", "relation": "hasPart", "scheme": "doi", "resource_type": "software"},
     {"identifier": "10.5281/zenodo.24094203", "relation": "hasPart", "scheme": "doi", "resource_type": "software"},
     {"identifier": "10.5281/zenodo.24167919", "relation": "hasPart", "scheme": "doi", "resource_type": "software"},
-    {"identifier": "10.5281/zenodo.25072372", "relation": "hasPart", "scheme": "doi", "resource_type": "software"},
+    {"identifier": "10.5281/zenodo.25154426", "relation": "hasPart", "scheme": "doi", "resource_type": "software"},
     {"identifier": "https://aiqc-hub.github.io/nrtqc-suite/", "relation": "isDocumentedBy", "scheme": "url"}
   ]
 }

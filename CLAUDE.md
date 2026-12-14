@@ -9,8 +9,9 @@ of each tool the suite bundles, so a paper can cite the four once.
 - Site: <https://aiqc-hub.github.io/nrtqc-suite/>
 - Repository: <https://github.com/AIQC-Hub/nrtqc-suite>
 - The suite was named nrt-audit (repository AIQC-Hub/nrt-audit) until 1.3.0;
-  it was renamed on 2026-12-13. The local clone is still in
-  `/scratch/workspace/nrt-audit`. GitHub redirects the old repository URL,
+  it was renamed on 2026-12-13. The local clone is in
+  `/scratch/workspace/nrt-suite` (folder `nrt-audit` until 2026-12-13).
+  GitHub redirects the old repository URL,
   but not the old site URL, which answers 404.
 
 | Tool | Repository | Bundled in 1.3.1 | Version DOI |

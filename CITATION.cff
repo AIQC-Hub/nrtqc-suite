@@ -23,9 +23,8 @@ keywords:
   - quality control
   - near real time
   - Copernicus Marine
-version: "1.3.1"
-date-released: "2026-12-13"
-doi: "10.5281/zenodo.25160621"
+version: "1.3.2"
+date-released: "2026-12-14"
 identifiers:
   - type: doi
     value: "10.5281/zenodo.24890753"
@@ -63,7 +62,7 @@ references:
     authors:
       - family-names: "Saito"
         given-names: "Takaya"
-    version: "0.29.0"
-    date-released: "2026-12-10"
-    doi: "10.5281/zenodo.25072372"
+    version: "0.29.1"
+    date-released: "2026-12-13"
+    doi: "10.5281/zenodo.25154426"
     repository-code: "https://github.com/AIQC-Hub/nrtqc-diff"

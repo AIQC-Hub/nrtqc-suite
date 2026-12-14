@@ -17,12 +17,13 @@ four can be cited once.
 | [ctddump](https://github.com/AIQC-Hub/ctddump) | Converts the NetCDF files of the Copernicus Marine in situ products to Parquet, merges them, removes unusable profiles and obvious duplicates, and links the other duplicates | 0.43.1 |
 | [seastamp](https://github.com/AIQC-Hub/seastamp) | Stamps every position with the sea floor depth (GEBCO) and other sea attributes | 0.19.1 |
 | [nrtqclib](https://github.com/AIQC-Hub/nrtqclib) | Runs the automated NRT QC tests on temperature and salinity | 0.1.7 |
-| [nrtqc-diff](https://github.com/AIQC-Hub/nrtqc-diff) | Compares the distributed flags with nrtqclib's, as a dashboard and as tables and figures | 0.29.0 |
+| [nrtqc-diff](https://github.com/AIQC-Hub/nrtqc-diff) | Compares the distributed flags with nrtqclib's, as a dashboard and as tables and figures | 0.29.1 |
 
 ## Citing
 
 Cite the release of nrtqc-suite you used (see `CITATION.cff`, or GitHub's "Cite
-this repository"). Version 1.3.1 is
+this repository"). Version 1.3.2's DOI is assigned when Zenodo archives
+it. Version 1.3.1 is
 [doi:10.5281/zenodo.25160621](https://doi.org/10.5281/zenodo.25160621), and
 the concept DOI
 [10.5281/zenodo.24890753](https://doi.org/10.5281/zenodo.24890753) resolves to

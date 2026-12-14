@@ -9,9 +9,9 @@ one reference covers all four:
 
 > Saito, T. (2026). *nrtqc-suite: open tools for the near real time quality
 > control flags of in situ ocean profiles* (version {{< var suite.version >}}).
-> Zenodo. [doi:{{< var suite.doi >}}](https://doi.org/{{< var suite.doi >}})
+> Zenodo. DOI assigned when Zenodo archives this release.
 
-This DOI resolves to version {{< var suite.version >}}. The concept DOI,
+The concept DOI,
 [{{< var suite.concept_doi >}}](https://doi.org/{{< var suite.concept_doi >}}),
 resolves to the latest release. Releases 1.1.0 to 1.3.0 were published under
 the suite's former name, nrt-audit, and keep it in their records.

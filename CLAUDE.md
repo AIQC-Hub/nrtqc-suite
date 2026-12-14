@@ -121,9 +121,11 @@ A release names one version of each tool. To make one:
 3. Add the DOI to `_variables.yml` (`suite.doi`), `CITATION.cff` (`doi`),
    `cite.qmd` and the README.
 
-**Status (2026-12-13):** 1.3.1 (the rename to nrtqc-suite, same tools as
+**Status (2026-12-14):** 1.3.1 (the rename to nrtqc-suite, same tools as
 1.3.0) is released and archived on Zenodo: version DOI 10.5281/zenodo.25160621 (record
-25160621). 1.3.0 (2026-12-11, nrtqc-diff 0.29.0), the last
+25160621). On 2026-12-14 the author edited that record on zenodo.org to the
+title and description without "audit" (DataCite updated too), so it no longer
+matches the `.zenodo.json` in the tag `v1.3.1`; `develop`'s does. 1.3.0 (2026-12-11, nrtqc-diff 0.29.0), the last
 release named nrt-audit, has version DOI 10.5281/zenodo.25095955 (record
 25095955). 1.2.0 (2026-12-09,
 nrtqc-diff 0.28.0) has version DOI 10.5281/zenodo.25024551 (record
